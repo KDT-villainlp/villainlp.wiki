@@ -24,7 +24,7 @@ _업데이트 중_
 |Category|Tech Stack|기록|
 |---|---|---|
 |Architectue|MVVM||
-|DI|Hilt||
+|DI|Hilt|[의존성 주입](https://github.com/KDT-villainlp/villainlp/wiki/DI)|
 |Asynchronous|Corutines, Flow||
 |Jetpack|DataBinding, Navigation||
 |Image|Coil, Glide||
