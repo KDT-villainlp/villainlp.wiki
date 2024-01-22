@@ -13,3 +13,8 @@
   <ul>
     <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/API-%EC%84%9C%EB%B2%84">API 서버</a></li>
   </ul>
+<h1> 📖 기타 기록 </h1>
+  <ul>
+    <li><a href="https://www.possolutions.com.au/blog/setting-your-priorities-right-%E2%80%A6-p0-p1-p2-%E2%80%A6">priority</a></li>
+    <li><a href="https://jnhro1.github.io/web/2021/06/10/github-issue,milestone.html">issues & milestone</a></li>
+  </ul>
