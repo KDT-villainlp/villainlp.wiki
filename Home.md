@@ -21,14 +21,14 @@ _업데이트 중_
 ### Android
 <div align="center">
 
-|Category|Tech Stack|
-|---|---|
-|Architectue|MVVM|
-|DI|Hilt|
-|Asynchronous|Corutines, Flow|
-|Jetpack|DataBinding, Navigation|
-|Image|Coil, Glide|
-|etc|OpenAI API, Firebase|
+|Category|Tech Stack|기록|
+|---|---|---|
+|Architectue|MVVM||
+|DI|Hilt||
+|Asynchronous|Corutines, Flow||
+|Jetpack|DataBinding, Navigation||
+|Image|Coil, Glide||
+|etc|OpenAI API, Firebase||
 
 </div>
 
