@@ -4,6 +4,8 @@
     <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/Git-Convention">Git Convention</a></li>
     <li><a href="https://www.figma.com/file/yLlkNlmPgHXLpMU3t4GYN1/Villainlp_TeamProject_app_design?type=design&node-id=0%3A1&mode=design&t=PKwEaTSNWfoXALKN-1">Design</a></li>
     <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a></li>
+    <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80">개발일지</a></li>
+
   </ul>
 <h1> 🤖 Android 기록 </h1>
   <ul>
