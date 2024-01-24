@@ -41,6 +41,8 @@ _업데이트 중_
 |<img src="https://github.com/KDT-villainlp/villainlp/assets/139526068/baaa22c4-501d-4e5c-bc7f-d9ae52339a13" width="200" height="200" />|<img src="https://github.com/KDT-villainlp/villainlp/assets/139526068/428a84af-1c92-45cf-9558-abc03c03fb4b" width="200" height="200" />|<img src="https://github.com/KDT-villainlp/villainlp/assets/139526068/e1eac2d7-157b-4a21-883a-3f85830fa799" width="200" height="200" />|
 |Android|Android|AI|
 
-[Git Convention](https://github.com/KDT-villainlp/villainlp/wiki/Git-Convention)
-
+[Git Convention](https://github.com/KDT-villainlp/villainlp/wiki/Git-Convention)  
+  
+  
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FKDT-villainlp%2Fvillainlp%2Fwiki&count_bg=%23353932&title_bg=%23698AE5&icon=&icon_color=%23E7E7E7&title=%F0%9F%A4%97+Thanx+%F0%9F%A4%97&edge_flat=false)](https://hits.seeyoufarm.com)
 </div>
