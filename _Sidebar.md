@@ -10,6 +10,8 @@
 <h1> 🤖 Android 기록 </h1>
   <ul>
     <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/DI">DI</a></li>
+    <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/Button-Color">ButtonColor</a></li>
+    <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/Swipe-%EC%82%AD%EC%A0%9C">SwipeDismiss</a></li>
   </ul>
 <h1> 🖥 Server 기록 </h1>
   <ul>
