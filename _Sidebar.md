@@ -14,10 +14,6 @@
     <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/Swipe-%EC%82%AD%EC%A0%9C">SwipeDismiss</a></li>
     <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0">배포하기</a></li>
   </ul>
-<h1> 🖥 Server 기록 </h1>
-  <ul>
-    <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/API-%EC%84%9C%EB%B2%84">API 서버</a></li>
-  </ul>
 <h1> 📖 기타 기록 </h1>
   <ul>
     <li><a href="https://www.possolutions.com.au/blog/setting-your-priorities-right-%E2%80%A6-p0-p1-p2-%E2%80%A6">priority</a></li>
