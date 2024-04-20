@@ -10,9 +10,8 @@
 <h1> 🤖 Android 기록 </h1>
   <ul>
     <li><a href="https://rogue-clove-542.notion.site/Hilt-DI-d372b97885d9469385c14a6fa73f4a84">Hilt DI</a></li>
-    <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/etc">ButtonColor</a></li>
-    <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/Swipe-%EC%82%AD%EC%A0%9C">SwipeDismiss</a></li>
     <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0">배포하기</a></li>
+    <li><a href="https://github.com/KDT-villainlp/villainlp/wiki/etc">ButtonColor</a></li>
   </ul>
 <h1> 📖 기타 기록 </h1>
   <ul>
