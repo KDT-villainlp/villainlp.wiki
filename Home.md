@@ -2,9 +2,11 @@
 <div align="center">
 
 <br><br><br><br>
+<img src="https://github.com/KDT-villainlp/villainlp/assets/139526068/8ceda878-27a5-4c36-9c62-d02de58628a0" width="75" height="75" />
+
 앱 아이콘
 ### AI와 함께 만들어나가는 나만의 소설
-다운로드 : [노블라블라](https://play.google.com/store/apps)
+다운로드 : [노블라블라](https://play.google.com/store/apps/details?id=com.villainlp.novlahvlah&hl=en-US&ah=pMgiHg8twhcBZkay-dVoWs17578)
 <br><br><br><br>
 
 </div>
@@ -12,7 +14,7 @@
 ## OverView
 |창작마당|소설릴레이|도서관|소설리뷰|
 |:---:|:---:|:---:|:---:|
-|![home](https://github.com/KDT-villainlp/villainlp/assets/139526068/5a958a71-6107-45f0-ba82-23569dc902b1)|![채팅2](https://github.com/KDT-villainlp/villainlp/assets/139526068/5090285c-b3c6-4d15-b652-3a1e90dfbb65)|![도서관](https://github.com/KDT-villainlp/villainlp/assets/139526068/a37912f2-d717-49fe-b582-93e8b20b9c01)|![코멘트](https://github.com/KDT-villainlp/villainlp/assets/139526068/b0a0caf2-521f-4bd1-b312-90edd0282d26)|
+|![창작마당](https://github.com/KDT-villainlp/villainlp/assets/139526068/64f58785-d102-494e-a06e-42f98cd49314)|![채팅2](https://github.com/KDT-villainlp/villainlp/assets/139526068/5090285c-b3c6-4d15-b652-3a1e90dfbb65)|![도서관](https://github.com/KDT-villainlp/villainlp/assets/139526068/a37912f2-d717-49fe-b582-93e8b20b9c01)|![코멘트](https://github.com/KDT-villainlp/villainlp/assets/139526068/b0a0caf2-521f-4bd1-b312-90edd0282d26)|
 
 ## TechStack  
 
