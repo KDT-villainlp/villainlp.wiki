@@ -6,7 +6,7 @@
 
 앱 아이콘
 ### AI와 함께 만들어나가는 나만의 소설
-다운로드 : [노블라블라](https://play.google.com/store/apps/details?id=com.villainlp.novlahvlah&hl=en-US&ah=pMgiHg8twhcBZkay-dVoWs17578)
+다운로드 : [노블라블라](https://play.google.com/store/apps/details?id=com.villainlp.novlahvlah)
 <br><br><br><br>
 
 </div>
