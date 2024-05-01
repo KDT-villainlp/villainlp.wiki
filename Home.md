@@ -17,9 +17,6 @@
 |![창작마당](https://github.com/KDT-villainlp/villainlp/assets/139526068/64f58785-d102-494e-a06e-42f98cd49314)|![채팅2](https://github.com/KDT-villainlp/villainlp/assets/139526068/5090285c-b3c6-4d15-b652-3a1e90dfbb65)|![도서관](https://github.com/KDT-villainlp/villainlp/assets/139526068/a37912f2-d717-49fe-b582-93e8b20b9c01)|![코멘트](https://github.com/KDT-villainlp/villainlp/assets/139526068/b0a0caf2-521f-4bd1-b312-90edd0282d26)|
 
 ## TechStack  
-
-_업데이트 중_  
-
 ### Android
 <div align="center">
 
